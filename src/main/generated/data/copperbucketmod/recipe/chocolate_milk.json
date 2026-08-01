@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:cocoa_beans",
+    "M": "copperbucketmod:milk_copper_bucket",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "CSC",
+    "CMC",
+    "CCC"
+  ],
+  "result": {
+    "id": "copperbucketmod:chocolate_milk"
+  }
+}

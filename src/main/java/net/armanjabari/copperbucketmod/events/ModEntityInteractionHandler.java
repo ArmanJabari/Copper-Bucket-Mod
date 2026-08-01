@@ -1,37 +1,40 @@
 package net.armanjabari.copperbucketmod.events;
 
-import net.fabricmc.fabric.api.event.player.UseEntityCallback;
-import net.minecraft.entity.passive.CowEntity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.sound.SoundCategory;
-import net.minecraft.sound.SoundEvents;
-import net.minecraft.util.ActionResult;
 import net.armanjabari.copperbucketmod.item.ModItems;
+import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.EntityHitResult;
 
 public class ModEntityInteractionHandler {
     public static void register() {
-        UseEntityCallback.EVENT.register((player, world, hand, entity, hitResult) -> {
-            if (!world.isClient && entity instanceof CowEntity) {
-                ItemStack heldItem = player.getStackInHand(hand);
+        UseEntityCallback.EVENT.register((Player player, Level level, InteractionHand hand, Entity entity, EntityHitResult hitResult) -> {
+            if (entity.getType() == EntityType.COW && entity instanceof LivingEntity livingEntity && !livingEntity.isBaby()) {
+                ItemStack heldItem = player.getItemInHand(hand);
 
-                if (heldItem.isOf(ModItems.COPPER_BUCKET)) {
+                if (heldItem.is(ModItems.COPPER_BUCKET)) {
+                    player.playSound(SoundEvents.COW_MILK, 1.0F, 1.0F);
                     ItemStack milkBucket = new ItemStack(ModItems.MILK_COPPER_BUCKET);
 
-                    world.playSound(null, player.getBlockPos(), SoundEvents.ITEM_BUCKET_FILL, SoundCategory.PLAYERS, 1.0F, 1.0F);
+                    heldItem.shrink(1);
 
-                    if (player.getAbilities().creativeMode) {
-                        player.setStackInHand(hand, milkBucket);
-                    } else {
-                        heldItem.decrement(1);
-                        if (!player.getInventory().insertStack(milkBucket)) {
-                            player.setStackInHand(hand, milkBucket);
-                        }
+                    if (heldItem.isEmpty()) {
+                        player.setItemInHand(hand, milkBucket);
+                    } else if (!player.getInventory().add(milkBucket)) {
+                        player.drop(milkBucket, false);
                     }
 
-                    return ActionResult.SUCCESS;
+                    return InteractionResult.SUCCESS;
                 }
             }
-            return ActionResult.PASS;
+            return InteractionResult.PASS;
         });
     }
 }

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "B": "copperbucketmod:copper_bucket",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "ASA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+    "id": "copperbucketmod:apple_juice"
+  }
+}

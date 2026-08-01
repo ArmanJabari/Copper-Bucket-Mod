@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "copperbucketmod:ice_cream_bucket",
+    "M": "minecraft:melon_slice",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "MSM",
+    "MIM",
+    "MMM"
+  ],
+  "result": {
+    "id": "copperbucketmod:melon_ice_cream"
+  }
+}

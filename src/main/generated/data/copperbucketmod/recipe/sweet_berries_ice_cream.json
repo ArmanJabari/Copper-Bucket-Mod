@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "copperbucketmod:ice_cream_bucket",
+    "R": "minecraft:sweet_berries",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "RSR",
+    "RIR",
+    "RRR"
+  ],
+  "result": {
+    "id": "copperbucketmod:sweet_berries_ice_cream"
+  }
+}

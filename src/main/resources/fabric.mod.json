@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "copper-bucket-mod",
+	"id": "copperbucketmod",
 	"version": "${version}",
 	"name": "Copper Bucket Mod",
 	"description": "This mod adds copper buckets to Minecraft, giving players a fresh new vibe in their gameplay! ",
@@ -9,10 +9,10 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/copper-bucket",
-		"sources": "https://github.com/armanjabari/Copper-Bucket-Mod"
+		"sources": "https://github.com/ArmanJabari/Copper-Bucket-Mod"
 	},
-	"license": "MIT",
-	"icon": "assets/copper-bucket-mod/icon.png",
+	"license": "MIT-License",
+	"icon": "assets/copperbucketmod/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -20,21 +20,15 @@
 		],
 		"fabric-datagen": [
 			"net.armanjabari.copperbucketmod.CopperBucketModDataGenerator"
-		],
-		"client" : [
-			"net.armanjabari.copperbucketmod.CopperBucketModClient"
 		]
 	},
 	"mixins": [
-		"copper-bucket-mod.mixins.json"
+		"copperbucketmod.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.16.10",
-		"minecraft": "~1.21.1",
-		"java": ">=21",
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.1",
+		"java": ">=25",
 		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
 	}
 }

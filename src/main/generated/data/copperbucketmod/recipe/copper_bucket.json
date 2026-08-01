@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    "C C",
+    " C "
+  ],
+  "result": {
+    "id": "copperbucketmod:copper_bucket"
+  }
+}

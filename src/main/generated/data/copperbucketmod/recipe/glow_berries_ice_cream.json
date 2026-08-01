@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:glow_berries",
+    "I": "copperbucketmod:ice_cream_bucket",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "GSG",
+    "GIG",
+    "GGG"
+  ],
+  "result": {
+    "id": "copperbucketmod:glow_berries_ice_cream"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "copperbucketmod:milk_copper_bucket",
+  "result": {
+    "id": "copperbucketmod:cream_bucket"
+  }
+}

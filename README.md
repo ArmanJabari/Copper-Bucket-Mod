@@ -2,7 +2,7 @@
   
   [![Modrinth Downloads](https://img.shields.io/modrinth/dt/copper-bucket?color=5da545&label=Downloads&style=flat&logo=modrinth)](https://modrinth.com/mod/copper-bucket)
   [![Modrinth Followers](https://img.shields.io/modrinth/followers/copper-bucket?color=5da545&label=Followers&style=flat&logo=modrinth)](https://modrinth.com/mod/copper-bucket)
-  [![Supported Versions](https://img.shields.io/modrinth/game-versions/copper-bucket?color=5da545&style=flat&logo=modrinth)](https://modrinth.com/mod/copper-bucket)
+  ![Supported Versions](https://img.shields.io/badge/Minecraft-26.1.1_%7C_26.1.2-5da545?style=flat&logo=modrinth)
 </div>
 
 This mod adds `Copper Bucket` along with various `drinks` and `Ice Creams` to Minecraft, providing a fresh experience to your game.and creates a new section called `Copper Bucket Tab` in your creative inventory, making it easier to access the items.

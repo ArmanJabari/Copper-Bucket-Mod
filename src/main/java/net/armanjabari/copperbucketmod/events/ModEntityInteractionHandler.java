@@ -6,7 +6,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -16,7 +16,8 @@ import net.minecraft.world.phys.EntityHitResult;
 public class ModEntityInteractionHandler {
     public static void register() {
         UseEntityCallback.EVENT.register((Player player, Level level, InteractionHand hand, Entity entity, EntityHitResult hitResult) -> {
-            if (entity.getType() == EntityType.COW && entity instanceof LivingEntity livingEntity && !livingEntity.isBaby()) {
+
+            if (entity.getType() == EntityTypes.COW && entity instanceof LivingEntity livingEntity && !livingEntity.isBaby()) {
                 ItemStack heldItem = player.getItemInHand(hand);
 
                 if (heldItem.is(ModItems.COPPER_BUCKET)) {
